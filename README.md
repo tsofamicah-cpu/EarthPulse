@@ -1,2 +1,0 @@
-# EarthPulse
-web for climate
